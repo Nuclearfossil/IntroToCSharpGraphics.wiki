@@ -8,13 +8,13 @@ It's all very rudimentary stuff, focusing on a number of lower level bits (sendi
 
 ## What's where
 
-source/lesson01
+### source/lesson01
  - OpenGL and the Fixed Function Pipeline
 
-source/ShaderIntroduction
+### source/ShaderIntroduction
  - Opengl and their shader model
 
-source/D3D11Introduction
+### source/D3D11Introduction
  - Direct 3D 11 and their shader model
  - Open Asset Import Library
  - Debugging shaders with Visual Studio
