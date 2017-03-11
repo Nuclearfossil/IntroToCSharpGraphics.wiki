@@ -8,6 +8,8 @@ It's all very rudimentary stuff, focusing on a number of lower level bits (sendi
 
 ## What's where
 
+Future documentation will be found here: https://nuclearfossil.github.io/IntroToCSharpGraphics/
+
 ### source/lesson01
  - OpenGL and the Fixed Function Pipeline
 
